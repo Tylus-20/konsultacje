@@ -30,3 +30,4 @@ python hello.py
 - Django 6
 - SQLite
 - Git / GitHub (kontrola wersji)
+- VS Code
