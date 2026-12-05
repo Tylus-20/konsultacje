@@ -29,4 +29,4 @@ python hello.py
 - Python 3.13
 - Django 6
 - SQLite
-- Git / GitHub
+- Git / GitHub / VS Code
