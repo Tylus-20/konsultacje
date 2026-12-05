@@ -13,9 +13,15 @@ python -m venv .venv
 # instalacja zaleznosci
 pip install -r requirements.txt
 
-# uruchomienie skryptu testowego
-python hello.py
+# migracje bazy danych
+python manage.py migrate
+
+# uruchomienie serwera developerskiego
+python manage.py runserver
 ```
+
+Aplikacja bedzie dostepna pod adresem http://127.0.0.1:8000/, a panel administracyjny
+pod http://127.0.0.1:8000/admin/ (wymaga wlasnego superusera: `python manage.py createsuperuser`).
 
 ## Planowane funkcje
 
