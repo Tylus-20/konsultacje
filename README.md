@@ -23,3 +23,10 @@ python hello.py
 - Przegladanie listy specjalistow wedlug specjalizacji
 - Rezerwacja terminu konsultacji online/stacjonarnie/hybrydowo
 - Panel administracyjny do zarzadzania specjalistami i terminami
+
+## Technologie
+
+- Python 3.13
+- Django 6
+- SQLite
+- Git / GitHub
