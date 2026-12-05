@@ -1,4 +1,4 @@
-# Konsultacje Psychologiczne
+# Konsultacje Psychologiczne - System Rezerwacji
 
 Projekt zaliczeniowy z przedmiotu Projektowanie aplikacji webowych (SWPS) -
 system rezerwacji konsultacji psychologicznych.
