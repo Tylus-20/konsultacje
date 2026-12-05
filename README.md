@@ -16,3 +16,10 @@ pip install -r requirements.txt
 # uruchomienie skryptu testowego
 python hello.py
 ```
+
+## Planowane funkcje
+
+- Rejestracja i logowanie uzytkownikow
+- Przegladanie listy specjalistow wedlug specjalizacji
+- Rezerwacja terminu konsultacji online/stacjonarnie/hybrydowo
+- Panel administracyjny do zarzadzania specjalistami i terminami
