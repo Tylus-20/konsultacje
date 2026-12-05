@@ -11,7 +11,7 @@ def is_venv_active() -> bool:
 def main() -> None:
     console = Console()
 
-    table = Table(title="Specjalisci - Konsultacje psychologiczne")
+    table = Table(title="Specjalisci - Konsultacje psychologiczne (lab 1)")
     table.add_column("Imie i nazwisko", style="cyan")
     table.add_column("Specjalizacja", style="magenta")
     table.add_column("Cena (PLN)", justify="right", style="green")
