@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Specjalisci - Konsultacje</title>
+</head>
+<body>
+    <h1>Lista specjalistow</h1>
+    <ul>
+        {% for specialist in specialists %}
+            <li>
+                <a href="{% url 'booking:specialist_detail' specialist.pk %}">
+                    {{ specialist.first_name }} {{ specialist.last_name }}
+                </a>
+                - {{ specialist.get_mode_display }} - {{ specialist.price }} PLN
+                <br>
+                Specjalizacje:
+                {% for specialization in specialist.specializations.all %}
+                    {{ specialization.name }}{% if not forloop.last %}, {% endif %}
+                {% empty %}
+                    brak
+                {% endfor %}
+            </li>
+        {% empty %}
+            <li>Brak specjalistow.</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
